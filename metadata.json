@@ -1,0 +1,6 @@
+{
+  "name": "Dead Drop",
+  "description": "A tactical color-passing card game with Dumpster Dive ring swaps, Scan and Deflect power-ups, and live neighbor pass feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
